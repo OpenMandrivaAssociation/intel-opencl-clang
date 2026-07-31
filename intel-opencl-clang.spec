@@ -1,5 +1,5 @@
 Name: intel-opencl-clang
-Version: 21.1.1
+Version: 22.1.2
 Release: 1
 Summary: Library to compile OpenCL C kernels to SPIR-V modules
 
@@ -31,7 +31,7 @@ This package contains libraries and header files for
 developing against %{name}
 
 %prep
-%autosetup -n opencl-clang-%{version} -p1
+%autosetup -n opencl-clang-22.1.2 -p1
 #sed -i 's/$<TARGET_FILE:clang>/$<TARGET_FILE:clang%{?llvm_compat}>/' cl_headers/CMakeLists.txt
 
 %build
