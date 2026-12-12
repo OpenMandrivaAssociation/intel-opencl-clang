@@ -8,7 +8,6 @@ URL:     https://github.com/intel/opencl-clang
 Source0: %{url}/archive/%{version}/opencl-clang-%{version}.tar.gz
 
 BuildRequires: cmake
-BuildRequires: clang
 BuildRequires: pkgconfig(libffi)
 BuildRequires: make
 BuildRequires: llvm-devel
